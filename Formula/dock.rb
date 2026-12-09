@@ -4,28 +4,28 @@
 class Dock < Formula
   desc "Deploy apps, databases and agents to servers you own"
   homepage "https://dock.nordtempo.com"
-  version "0.82.0"
+  version "0.83.0"
   license "AGPL-3.0-only"
 
   on_macos do
     on_arm do
-      url "https://github.com/NordTempo/tempoDock/releases/download/v0.82.0/dock-cli-darwin-arm64"
-      sha256 "1f4bce2f1834ed439349707dc181cf5b4683492d8ba425826355e475b8b076d4"
+      url "https://github.com/NordTempo/tempoDock/releases/download/v0.83.0/dock-cli-darwin-arm64"
+      sha256 "f97a7aa3a4cd7ec9075483d2f0bbf3cd80a65fb89736121c75cafecd285a95bf"
     end
     on_intel do
-      url "https://github.com/NordTempo/tempoDock/releases/download/v0.82.0/dock-cli-darwin-amd64"
-      sha256 "56bd674fa8938628835f9c85e827e8543eb488476e4a9388d4984593cb65b647"
+      url "https://github.com/NordTempo/tempoDock/releases/download/v0.83.0/dock-cli-darwin-amd64"
+      sha256 "f0950c747bdbd53f124226c99d6436e26b6be820e4cd5198e6ce7b1aab0723b6"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/NordTempo/tempoDock/releases/download/v0.82.0/dock-cli-linux-arm64"
-      sha256 "60f59aacc870f64b49147fa53746966758b044f881491e3909da8145a19b3439"
+      url "https://github.com/NordTempo/tempoDock/releases/download/v0.83.0/dock-cli-linux-arm64"
+      sha256 "9829ca20164ae51287c796ad1108d6d8e6df0bbb37ac9817de523d6a506df699"
     end
     on_intel do
-      url "https://github.com/NordTempo/tempoDock/releases/download/v0.82.0/dock-cli-linux-amd64"
-      sha256 "de8b82d3fb004a99685e30ea97b974350ff4d659d0a422fcf345b80a2c7db1d7"
+      url "https://github.com/NordTempo/tempoDock/releases/download/v0.83.0/dock-cli-linux-amd64"
+      sha256 "307981deb47ca78968c12db269ca10c15f6f8848263e7346e9b1bc9f2aeac8b8"
     end
   end
 
